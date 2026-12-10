@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="638" viewBox="0 0 1000 638" fill="none">
+  <title>Sample retail fit-out floor plan</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#dbe5ed" stroke-width="1"/></pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M-2 2l4-4M0 10L10 0m-2 12 4-4" stroke="#c5d5e1" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1000" height="638" fill="#f7fafc"/><rect width="1000" height="638" fill="url(#grid)"/>
+  <path d="M132 86H851V527H674M530 527H132V86Z" fill="#fff" stroke="#263a4c" stroke-width="8"/>
+  <path d="M136 92H349V237H136m-2 122h152v164h-152m514-431h195v162H648z" fill="#ebf1f5"/>
+  <path d="M136 95h208v138H136m0 131h144v158H136M654 94h187v155H654" fill="url(#hatch)" opacity=".38"/>
+  <path d="M350 91V236H280m-61 0h-85m149 288V362h-51m-58 0h-40m515-271v161h194m-725 56H99m33-215H99m33 435H99m20-435v433m12 23v21m719-21v21m-714-9h710" stroke="#526b7d" stroke-width="3"/>
+  <path d="M220 236a60 60 0 0 1 60-60v60m-106 126a59 59 0 0 1 58 58v-58" stroke="#7991a3" stroke-width="2"/>
+  <path d="M530 526v-72a72 72 0 0 1 72 72m72 0v-72a72 72 0 0 0-72 72" stroke="#7991a3" stroke-width="2"/>
+  <g fill="#e5edf3" stroke="#a7becd" stroke-width="2"><rect x="390" y="115" width="50" height="190" rx="4"/><rect x="489" y="137" width="105" height="54" rx="5"/><rect x="521" y="240" width="74" height="45" rx="5"/><rect x="365" y="365" width="155" height="49" rx="5"/><path d="M711 332h106v137h-43v-94h-63z"/><rect x="174" y="396" width="40" height="70" rx="4"/></g>
+  <path d="M41 93l12-24 12 24-12-5-12 5z" fill="#263a4c"/>
+  <g font-family="Arial,sans-serif" font-weight="600" fill="#465e70" font-size="16" text-anchor="middle"><text x="240" y="154">STOCKROOM</text><text x="240" y="175">A-01</text><text x="207" y="489">FITTING</text><text x="748" y="150">SERVICE / MEP</text><text x="546" y="336">SALES FLOOR</text><text x="768" y="312">CASH WRAP</text><text x="602" y="589">MALL ENTRANCE</text><text x="367" y="55">RETAIL UNIT · TYPICAL FLOOR PLAN</text><text x="53" y="112">N</text></g>
+  <g font-family="Arial,sans-serif" fill="#607b8d" font-size="12"><text x="459" y="558">18 400 mm</text><text transform="translate(108 342)rotate(-90)">11 250 mm</text><text x="767" y="592">Indicative layout</text></g>
+</svg>

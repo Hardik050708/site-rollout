@@ -1,0 +1,14 @@
+name = "site-rollout-erpnext"
+main = "worker.mjs"
+compatibility_date = "2026-12-10"
+workers_dev = false
+
+routes = [
+  { pattern = "rollout.example.com/erpnext/*", zone_name = "example.com" }
+]
+
+[vars]
+APP_ORIGIN = "https://rollout.example.com"
+ERP_ORIGIN = "https://erp.example.com"
+API_PREFIX = "/erpnext"
+ALLOW_DEMO_TOKENS = "false"
